@@ -1,0 +1,6 @@
+[
+    { "id": "1", "name": "Data Source" },
+    { "id": "2", "name": "Transformer" },
+    { "id": "3", "name": "Model" },
+    { "id": "4", "name": "Sink" }
+]
